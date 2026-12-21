@@ -1,0 +1,14 @@
+{
+  "version": "9.9.0",
+  "date": "2026-12-21",
+  "url": "https://github.com/ope0000/ope0000.github.io/releases/download/v9.9.0/RAVN.exe",
+  "size": 18967040,
+  "sha256": "3be802346441f8504fe8b88e0a059443209774df0b657867c5f7c02b98bcbf0a",
+  "notes": [
+    "RAVN parle maintenant 9 langues : français, anglais, espagnol, portugais (Brésil), allemand, italien, arabe, chinois et japonais. Elle suit la langue de Windows, et se change dans Comptes et réglages.",
+    "Quelques écrans restent en français pour l'instant (rétrospective, salle de replay, coffre, sauvegarde et une partie des réglages). En arabe, les textes sont bien écrits de droite à gauche, mais la mise en page reste de gauche à droite.",
+    "La recherche de parties par date accepte plus de formats, comme 12.12.26 ou 2026-12-12.",
+    "Petites corrections de texte : pluriels et rangs (1re, 2e…)."
+  ],
+  "sig": "518b004ff6b8384af5461fe818bdfa9b7bf76635426d6e1a29d60058e5994cb9a29503edf231fcec7a5f2dde504351c0cac2d60e71b52803a89f7d0c1a876101"
+}

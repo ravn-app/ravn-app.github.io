@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité de RAVN</title>
+<meta name="description" content="Aucun cookie sur ce site. RAVN garde tes données sur ton PC : voici exactement ce qu'il contacte.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#050506">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icone-32.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="RAVN">
+<meta property="og:title" content="Confidentialité de RAVN">
+<meta property="og:description" content="Aucun cookie sur ce site. RAVN garde tes données sur ton PC : voici exactement ce qu'il contacte.">
+<meta property="og:image" content="https://ravn-app.github.io/img/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+<div class="bar">
+<a class="logo" href="index.html" aria-label="RAVN, accueil"><img src="img/ravn.png" alt="RAVN" width="1845" height="272"></a>
+<nav class="links" aria-label="Menu"><a href="index.html#fonctions">Fonctions</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html">Aide</a></nav>
+<details class="menu"><summary aria-label="Ouvrir le menu"><span></span></summary><nav aria-label="Menu"><a href="index.html#fonctions">Fonctions</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html">Aide</a><a href="mailto:ope1765@protonmail.com">Contact</a></nav></details>
+<a class="btn main" href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger</a>
+</div>
+</header>
+<main id="contenu">
+<div class="doc">
+<h1>Confidentialité</h1>
+<p class="intro">Ce site ne pose aucun cookie et ne mesure rien. RAVN garde tes données sur ton PC et n'envoie rien à son auteur.</p>
+<div class="glass box">
+<ul>
+<li>Aucun cookie, aucun traceur, aucune statistique de visite, aucune publicité, aucun formulaire.</li>
+<li>Aucune police, aucun script ni aucune image chargés depuis un autre site.</li>
+<li>Dans RAVN : pas de compte, pas de statistiques d'utilisation, pas de rapport de plantage envoyé.</li>
+</ul>
+</div>
+<nav class="scroll" aria-label="Sur cette page"><a href="#site">Le site</a><a href="#app">L'application</a><a href="#joueurs">Les autres joueurs</a><a href="#droits">Vos droits</a></nav>
+
+<h2 id="site">Le site</h2>
+<h3>Ce que le site ne fait pas</h3>
+<p>Ce site est fait de pages fixes. Il ne dépose aucun cookie et n'utilise aucun traceur, outil de mesure d'audience, publicité ni bouton de réseau social. C'est pour ça qu'il n'affiche aucun bandeau de consentement. Les polices sont servies par le site lui-même : votre navigateur ne contacte aucun autre serveur.</p>
+<h3>Ce que fait l'hébergeur</h3>
+<p>Le site est hébergé par GitHub (GitHub Pages). Comme tout serveur web, GitHub reçoit l'adresse IP des visiteurs. D'après sa documentation, GitHub l'enregistre pour des raisons de sécurité, que le visiteur ait un compte GitHub ou non. L'éditeur du site n'a pas accès à ces journaux : GitHub en est responsable, dans les conditions de sa <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité</a>. GitHub étant établi aux États-Unis, ces données peuvent y être transférées.</p>
+<p>RAVN se télécharge depuis les serveurs de GitHub (GitHub Releases), dans les mêmes conditions.</p>
+<h3>Si vous écrivez</h3>
+<p>Votre adresse e-mail et votre message servent seulement à vous répondre. Ils sont supprimés au plus tard un an après le dernier échange.</p>
+
+<h2 id="app">L'application RAVN</h2>
+<h3>Tes données restent sur ton PC</h3>
+<p>RAVN fonctionne sur ton ordinateur. Tes parties, tes statistiques, tes notes et tes réglages sont enregistrés dans le dossier <code>%APPDATA%\RAVN</code>, et nulle part ailleurs.</p>
+<h3>Ce que RAVN lit sur ton PC</h3>
+<p>Les replays que Brawlhalla enregistre (dossier <code>BrawlhallaReplays</code>), et des images du jeu installé pour les afficher. RAVN ne lit pas la mémoire du jeu, n'y injecte rien et ne modifie aucun de ses fichiers.</p>
+<h3>Les connexions que fait RAVN</h3>
+<div class="scroll-table"><table class="stack">
+<thead><tr><th>Service</th><th>Pourquoi</th><th>Ce qui est envoyé</th></tr></thead>
+<tbody>
+<tr><td data-l="Service">API officielle de Brawlhalla (api.brawlhalla.com)</td><td data-l="Pourquoi">Stats, rangs, recherche de joueurs</td><td data-l="Ce qui est envoyé">Les identifiants Brawlhalla de tes comptes et des joueurs que tu consultes, les pseudos que tu cherches</td></tr>
+<tr><td data-l="Service">Site de Brawlhalla (brawlhalla.com)</td><td data-l="Pourquoi">Images des légendes, actualités du jeu</td><td data-l="Ce qui est envoyé">Rien de particulier</td></tr>
+<tr><td data-l="Service">Steam (api.steampowered.com, steamcommunity.com)</td><td data-l="Pourquoi">Annonces de Brawlhalla publiées sur Steam, recherche par lien Steam</td><td data-l="Ce qui est envoyé">L'identifiant Steam que tu tapes dans la recherche</td></tr>
+<tr><td data-l="Service">Site de RAVN (GitHub)</td><td data-l="Pourquoi">Chercher une nouvelle version toutes les trois heures, et la télécharger</td><td data-l="Ce qui est envoyé">Le numéro de ta version de RAVN</td></tr>
+</tbody></table></div>
+<p>Comme pour toute connexion à Internet, chacun de ces services voit ton adresse IP. Tu peux couper les mises à jour automatiques dans <b>Comptes et réglages</b>.</p>
+<p>Les overlays du live sont servis par RAVN sur ton ordinateur seulement (adresse <code>127.0.0.1</code>) : ils ne sont pas joignables depuis Internet.</p>
+
+<h2 id="joueurs">Les autres joueurs</h2>
+<p>RAVN garde sur ton PC les pseudos, identifiants et statistiques publiques des joueurs que tu croises, pour te montrer tes bilans. Ces informations viennent de tes replays et de l'API publique de Brawlhalla. Elles restent sur ton PC, pour ton usage personnel, et ne sont jamais envoyées à l'auteur de RAVN.</p>
+<p>Ces statistiques sont publiées par Blue Mammoth Games, pas par RAVN. Pour qu'elles ne soient plus publiées, un joueur peut écrire à <a href="mailto:api@brawlhalla.com?subject=Brawlhalla%20API%20Data%20Removal">api@brawlhalla.com</a>, avec pour objet « Brawlhalla API Data Removal », comme l'indique la <a href="https://dev.brawlhalla.com/">documentation de l'API</a>. Une fois retirées de l'API, RAVN ne les reçoit plus.</p>
+<p>Les joueurs montrés sur ce site, dans les captures et dans la démo, sont inventés.</p>
+
+<h2 id="droits">Vos droits</h2>
+<p>L'éditeur ne détient aucune donnée sur les visiteurs de ce site ni sur les utilisateurs de RAVN, en dehors des e-mails reçus. Pour ces e-mails, vous pouvez demander l'accès, la correction ou l'effacement à <a href="mailto:ope1765@protonmail.com">ope1765@protonmail.com</a>.</p>
+<p>Pour les journaux de l'hébergeur, adressez-vous à GitHub. Pour les données publiées par l'API de Brawlhalla, adressez-vous à Blue Mammoth Games (<a href="https://dev.brawlhalla.com/reference/privacy/">dev.brawlhalla.com</a>). Vous pouvez aussi saisir la <a href="https://www.cnil.fr/fr/plaintes">CNIL</a>.</p>
+<p>Pour effacer les données de RAVN : désinstalle-le et réponds « Oui » quand il propose d'effacer tes données, ou supprime le dossier <code>%APPDATA%\RAVN</code>.</p>
+<p class="updated">Dernière mise à jour : 21 décembre 2026.</p>
+</div>
+</main>
+<footer>
+<div class="wrap foot">
+<div class="about"><img src="img/ravn.png" alt="RAVN" width="1845" height="272" loading="lazy"><p>Tracker Brawlhalla gratuit pour Windows, par Ope.</p></div>
+<nav aria-label="RAVN"><b>RAVN</b><a href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl>Télécharger</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html">Aide</a><a href="mailto:ope1765@protonmail.com">Contact</a></nav>
+<nav aria-label="Informations légales"><b>Légal</b><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a><a href="licences.txt">Licences des logiciels libres</a></nav>
+<p class="legal">RAVN est un projet de fan, non officiel. Il n'est ni approuvé ni soutenu par Blue Mammoth Games ou Ubisoft, et n'a aucun lien avec eux. Brawlhalla est une marque de Blue Mammoth Games. Les autres marques citées appartiennent à leurs propriétaires. © 2026 Ope.</p>
+</div>
+<img class="giant" src="img/ravn.png" alt="" width="1845" height="272" loading="lazy">
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

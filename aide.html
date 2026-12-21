@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aide de RAVN</title>
+<meta name="description" content="Installer RAVN, passer l'avertissement de Windows, mettre à jour, vérifier le fichier, désinstaller.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#050506">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icone-32.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="RAVN">
+<meta property="og:title" content="Aide de RAVN">
+<meta property="og:description" content="Installer RAVN, passer l'avertissement de Windows, mettre à jour, vérifier le fichier, désinstaller.">
+<meta property="og:image" content="https://ravn-app.github.io/img/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+<div class="bar">
+<a class="logo" href="index.html" aria-label="RAVN, accueil"><img src="img/ravn.png" alt="RAVN" width="1845" height="272"></a>
+<nav class="links" aria-label="Menu"><a href="index.html#fonctions">Fonctions</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html" aria-current="page">Aide</a></nav>
+<details class="menu"><summary aria-label="Ouvrir le menu"><span></span></summary><nav aria-label="Menu"><a href="index.html#fonctions">Fonctions</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html" aria-current="page">Aide</a><a href="mailto:ope1765@protonmail.com">Contact</a></nav></details>
+<a class="btn main" href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger</a>
+</div>
+</header>
+<main id="contenu">
+<div class="doc">
+<h1>Aide</h1>
+<p class="intro">Installer, mettre à jour, désinstaller. Et quoi faire si Windows bloque RAVN.</p>
+<nav class="scroll" aria-label="Sur cette page"><a href="#installer">Installer</a><a href="#smartscreen">Avertissement de Windows</a><a href="#smart-app-control">Smart App Control</a><a href="#maj">Mises à jour</a><a href="#verifier">Vérifier le fichier</a><a href="#langue">Langue</a><a href="#donnees">Tes données</a><a href="#desinstaller">Désinstaller</a><a href="#antivirus">Antivirus</a></nav>
+
+<h2 id="installer">Installer RAVN</h2>
+<ol>
+<li>Télécharge <b>RAVN.exe</b> sur ce site, et seulement ici.</li>
+<li>Ouvre-le. RAVN te propose de s'installer : clique sur <b>Installer</b>.</li>
+<li>Il se range dans tes applications (dossier <code>%LOCALAPPDATA%\Programs\RAVN</code>), avec un raccourci dans le menu Démarrer et sur le Bureau. Pas besoin de droits d'administrateur.</li>
+<li>Tu peux ensuite supprimer le RAVN.exe téléchargé.</li>
+</ol>
+<p>RAVN marche sur Windows 10 et 11 (64 bits). Il se base sur les replays que Brawlhalla enregistre sur ton PC.</p>
+<div class="cta"><a class="btn main" href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger RAVN <small data-si-version hidden><span data-version></span></small></a></div>
+
+<h2 id="smartscreen">« Windows a protégé votre ordinateur »</h2>
+<p>Windows affiche cet avertissement (SmartScreen) pour les programmes récents qu'il voit encore peu. Ce n'est pas un virus détecté : la réputation de RAVN auprès de Windows est encore jeune.</p>
+<ol>
+<li>Clique sur <b>Informations complémentaires</b>.</li>
+<li>Vérifie que l'application s'appelle bien <b>RAVN.exe</b>.</li>
+<li>Clique sur <b>Exécuter quand même</b>.</li>
+</ol>
+<p>Ne fais ça que pour un fichier téléchargé sur ce site. En cas de doute, <a href="#verifier">vérifie le fichier</a> d'abord.</p>
+
+<h2 id="smart-app-control">Smart App Control</h2>
+<p>Sur certains PC avec Windows 11, Smart App Control bloque les programmes qu'il ne connaît pas encore, sans proposer de passer outre. Si c'est ton cas, RAVN ne pourra pas s'ouvrir pour l'instant. Ne coupe pas Smart App Control juste pour RAVN : c'est une protection utile.</p>
+
+<h2 id="maj">Mises à jour</h2>
+<p>RAVN regarde toutes les trois heures s'il existe une nouvelle version. Il la télécharge en arrière-plan, vérifie qu'elle a bien été publiée par son auteur et qu'elle n'a pas été modifiée, puis l'installe au lancement suivant. Quand elle est prête, une icône apparaît en haut de RAVN : clique dessus pour redémarrer tout de suite.</p>
+<p>Tu peux couper les mises à jour automatiques dans <b>Comptes et réglages</b>, section <b>Version et mises à jour</b>. Les changements de chaque version sont dans les <a href="nouveautes.html">nouveautés</a>.</p>
+
+<h2 id="verifier">Vérifier le fichier</h2>
+<p>Pour être sûr que ton RAVN.exe est bien celui publié ici, compare son empreinte. Ouvre PowerShell et tape :</p>
+<pre><code id="cmd-sha">Get-FileHash "$env:USERPROFILE\Downloads\RAVN.exe" -Algorithm SHA256</code></pre>
+<button class="btn copy" type="button" data-copy="#cmd-sha">Copier la commande</button>
+<p>La ligne <b>Hash</b> doit être exactement :</p>
+<pre><code data-sha>voir latest.json</code></pre>
+<p class="dim">Empreinte de la version <span data-version>la plus récente</span>, aussi lisible dans <a href="latest.json">latest.json</a>.</p>
+
+<h2 id="langue">Changer de langue</h2>
+<p>RAVN parle français, anglais, espagnol, portugais du Brésil, allemand, italien, arabe, chinois et japonais. Au premier lancement, il prend la langue de Windows. Pour en changer : <b>Comptes et réglages</b>, <b>Langue</b>. Quelques écrans restent en français pour l'instant. En arabe, les textes s'écrivent bien de droite à gauche, mais la mise en page reste celle de gauche à droite.</p>
+
+<h2 id="donnees">Où sont tes données</h2>
+<p>Dans <code>%APPDATA%\RAVN</code> : ta base de parties, tes réglages et le coffre de replays. Pour les sauvegarder, copie ce dossier quand RAVN est fermé.</p>
+
+<h2 id="desinstaller">Désinstaller</h2>
+<p>Paramètres de Windows, <b>Applications</b>, <b>Applications installées</b>, <b>RAVN</b>, <b>Désinstaller</b>. RAVN te demande s'il doit aussi effacer tes données. Par défaut il les garde : si tu le réinstalles, tu retrouves tout.</p>
+
+<h2 id="antivirus">Ton antivirus bloque RAVN</h2>
+<p>Les petits programmes récents sont parfois signalés par erreur (un « faux positif »). <a href="#verifier">Vérifie le fichier</a>, puis signale l'erreur à ton antivirus (pour Microsoft Defender : <a href="https://www.microsoft.com/wdsi/filesubmission">soumission de fichier</a>). Préviens aussi l'auteur à <a href="mailto:ope1765@protonmail.com">ope1765@protonmail.com</a>.</p>
+</div>
+</main>
+<footer>
+<div class="wrap foot">
+<div class="about"><img src="img/ravn.png" alt="RAVN" width="1845" height="272" loading="lazy"><p>Tracker Brawlhalla gratuit pour Windows, par Ope.</p></div>
+<nav aria-label="RAVN"><b>RAVN</b><a href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl>Télécharger</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html">Aide</a><a href="mailto:ope1765@protonmail.com">Contact</a></nav>
+<nav aria-label="Informations légales"><b>Légal</b><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a><a href="licences.txt">Licences des logiciels libres</a></nav>
+<p class="legal">RAVN est un projet de fan, non officiel. Il n'est ni approuvé ni soutenu par Blue Mammoth Games ou Ubisoft, et n'a aucun lien avec eux. Brawlhalla est une marque de Blue Mammoth Games. Les autres marques citées appartiennent à leurs propriétaires. © 2026 Ope.</p>
+</div>
+<img class="giant" src="img/ravn.png" alt="" width="1845" height="272" loading="lazy">
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

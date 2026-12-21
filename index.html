@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAVN, tracker Brawlhalla gratuit pour Windows</title>
+<meta name="description" content="RAVN lit tes replays Brawlhalla et l'API officielle : stats, rivaux, rang et overlay de live, remplis tout seuls. Gratuit, sans pub, tes données restent sur ton PC.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#050506">
+<link rel="canonical" href="https://ravn-app.github.io/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icone-32.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="RAVN">
+<meta property="og:url" content="https://ravn-app.github.io/">
+<meta property="og:title" content="RAVN, tracker Brawlhalla gratuit pour Windows">
+<meta property="og:description" content="Tes parties Brawlhalla, comptées toutes seules : stats, rivaux, rang et overlay de live. Gratuit, sans pub, sans compte.">
+<meta property="og:image" content="https://ravn-app.github.io/img/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le logo de RAVN sur fond noir">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RAVN","description":"Tracker Brawlhalla gratuit pour Windows : il lit les replays et l'API officielle pour les stats, les rivaux, le rang et un overlay de live.","applicationCategory":"GameApplication","operatingSystem":"Windows 10, Windows 11","inLanguage":"fr","url":"https://ravn-app.github.io/","downloadUrl":"https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@type":"Person","name":"Ope"}}</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+<div class="bar">
+<a class="logo" href="index.html" aria-label="RAVN, accueil"><img src="img/ravn.png" alt="RAVN" width="1845" height="272"></a>
+<nav class="links" aria-label="Menu"><a href="index.html#fonctions">Fonctions</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html">Aide</a></nav>
+<details class="menu"><summary aria-label="Ouvrir le menu"><span></span></summary><nav aria-label="Menu"><a href="index.html#fonctions">Fonctions</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html">Aide</a><a href="mailto:ope1765@protonmail.com">Contact</a></nav></details>
+<a class="btn main" href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger</a>
+</div>
+</header>
+<main id="contenu">
+
+<section class="hero">
+<div class="wrap hero-in">
+<div class="r3d" id="r3d" data-tex="img/marque.png"><img src="img/marque.png" alt="" width="650" height="272"></div>
+<div class="hero-text">
+<a class="pill in" href="demo.html"><b>Nouveau</b>Toutes les pages de l'app, à essayer en ligne</a>
+<h1 class="in d1"><span>Toutes tes parties.</span> <span class="metal">Comptées toutes seules.</span></h1>
+<p class="lede in d2">RAVN lit les replays que Brawlhalla enregistre sur ton PC, et l'API officielle du jeu. Tes stats, tes rivaux, ton rang et l'overlay de ton live se remplissent pendant que tu joues.</p>
+<div class="cta in d3"><a class="btn main big" href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger pour Windows</a><a class="btn big" href="demo.html">Essayer la démo <span class="arr" aria-hidden="true">→</span></a></div>
+<p class="meta in d4"><span>Gratuit</span><span>Windows 10 et 11</span><span data-si-version hidden><span data-size></span></span><span data-si-version hidden>version <span data-version></span></span></p>
+</div>
+</div>
+</section>
+
+<section class="wrap stage" aria-labelledby="t-apercu">
+<h2 class="sr" id="t-apercu">L'app en images</h2>
+<div class="tabs" id="tabs" role="group" aria-label="Choisir une page de l'app" hidden>
+<button type="button" aria-pressed="true">Accueil</button><button type="button" aria-pressed="false">Parties</button><button type="button" aria-pressed="false">Légendes</button><button type="button" aria-pressed="false">Classé</button><button type="button" aria-pressed="false">Adversaires</button><button type="button" aria-pressed="false">Live</button>
+</div>
+<div class="win3d"><div class="win">
+<div class="win-bar" aria-hidden="true"><img src="img/icone-32.png" alt="" width="16" height="16">RAVN<span class="win-ctl"><i></i><i></i><i></i></span></div>
+<div class="win-view" id="vues">
+<img class="on" src="img/accueil.webp" alt="L'accueil de RAVN : le profil du joueur, son rang dans chaque mode, sa dernière session et ses dernières parties" width="1600" height="1000">
+<img data-src="img/parties.webp" alt="La page Parties : chaque partie avec son score en stocks, l'adversaire et la carte" width="1600" height="1000">
+<img data-src="img/legendes.webp" alt="La page Légendes : pourcentage de victoires et parties jouées avec chaque légende" width="1600" height="1000">
+<img data-src="img/classe.webp" alt="La page Classé : l'elo de chaque mode placé sur l'échelle des rangs" width="1600" height="1000">
+<img data-src="img/adversaires.webp" alt="La page Adversaires : les plus grands rivaux et le bilan contre chacun" width="1600" height="1000">
+<img data-src="img/live.webp" alt="La page Live TikTok : le score du live et le numéro de la room" width="1600" height="1000">
+</div>
+</div></div>
+<p class="stage-note">Captures de la vraie app, avec un joueur inventé et sans aucune image du jeu. <a href="demo.html">Tout se clique dans la démo</a>.</p>
+</section>
+
+<section class="wrap facts" aria-label="RAVN en chiffres">
+<div class="rv"><b>0 €</b><span>Gratuit, sans pub, sans abonnement.</span></div>
+<div class="rv d1"><b>0</b><span>compte à créer. Tes stats restent sur ton PC.</span></div>
+<div class="rv d2"><b data-nb-versions>26</b><span>versions depuis la première, le 11 décembre 2026.</span></div>
+<div class="rv d3"><b>3 min</b><span>pour l'installer, sans droits d'administrateur.</span></div>
+</section>
+
+<section class="wrap sec" id="fonctions" aria-labelledby="t-parties">
+<div class="sec-head rv">
+<p class="kick">Parties</p>
+<h2 id="t-parties">Chaque partie, lue dans tes replays. <span>Rien à saisir.</span></h2>
+<p class="lede">Le score en stocks, ta légende, l'adversaire, la carte et la durée. Et le film de la partie : chaque stock pris ou perdu, à la seconde près.</p>
+<ul class="ticks"><li>Victoires et défaites par mode</li><li>Recherche par légende, carte ou joueur</li><li>Une note sur chaque partie</li><li>Ta session du jour, résumée</li></ul>
+</div>
+<div class="layers rv" data-tilt data-rx="12" data-ry="-14">
+<div class="layers-in">
+<img class="ly back" src="img/vues/session.webp" alt="La carte Dernière session : 7 victoires, 4 défaites, 64 % de victoires et la courbe de la session" width="1545" height="453" loading="lazy">
+<img class="ly front" src="img/vues/partie.webp" alt="Le détail d'une partie : victoire 3 à 1, gestes par minute et film de la partie" width="1554" height="550" loading="lazy">
+</div>
+</div>
+
+<div class="sec-head rv after">
+<p class="kick">Adversaires</p>
+<h2>Tes rivaux ont un nom. <span>Et un bilan.</span></h2>
+<p class="lede">Ton bilan contre chaque joueur croisé, son elo, vos séries. Ceux qui te posent problème selon leur niveau, et tes meilleurs coéquipiers en 2v2.</p>
+<ul class="ticks"><li>Ton plus grand rival, puis les suivants</li><li>Ton niveau estimé d'après tes duels</li><li>N'importe quel joueur, par pseudo, ID ou lien Steam</li></ul>
+</div>
+<div class="layers flip rv" data-tilt data-rx="12" data-ry="14">
+<div class="layers-in">
+<img class="ly back" src="img/vues/eloface.webp" alt="Le pourcentage de victoires selon l'elo de l'adversaire" width="886" height="386" loading="lazy">
+<img class="ly front" src="img/vues/rivaux.webp" alt="Les trois plus grands rivaux, avec le bilan contre chacun : 226 à 104, 107 à 67, 100 à 50" width="1554" height="234" loading="lazy">
+</div>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-reste">
+<div class="sec-head rv">
+<p class="kick">Et aussi</p>
+<h2 id="t-reste">Tout ce que tu voulais savoir. <span>Sans rien demander.</span></h2>
+</div>
+<div class="bento">
+<article class="tile w4 rv"><h3>Classé</h3><p>Ton rang dans chaque mode et avec chaque coéquipier, ton record, et ton elo de fin de saison gardé de saison en saison.</p><div class="pic"><img src="img/vues/echelle.webp" alt="L'échelle des rangs avec l'elo du joueur en 1v1, en 2v2 et en 3v3" width="1554" height="418" loading="lazy"></div></article>
+<article class="tile rv d1"><h3>Le coffre</h3><p>Brawlhalla efface tes replays à chaque mise à jour. RAVN en garde une copie, et toute l'app tient dans une seule sauvegarde.</p><div class="pic left"><img src="img/vues/coffre.webp" alt="Le coffre : 2 572 replays à l'abri depuis avril" width="1546" height="394" loading="lazy"></div></article>
+<article class="tile w3 rv"><h3>Légendes</h3><p>Tes meilleures légendes, celles qui te battent, les armes, et ce que jouent les meilleurs joueurs de ta région.</p><div class="pic fade"><img src="img/vues/meta.webp" alt="La méta : les légendes les plus jouées par les 99 meilleurs joueurs d'Europe" width="1554" height="628" loading="lazy"></div></article>
+<article class="tile w3 rv d1"><h3>Comparer</h3><p>Deux joueurs, ton compte et ton smurf, deux saisons : côte à côte, chiffre par chiffre.</p><div class="pic"><img src="img/vues/versus.webp" alt="Deux comptes face à face : Nyxen et petit nuage" width="1546" height="263" loading="lazy"></div></article>
+<article class="tile text rv"><div><h3>Mini-fenêtre</h3><p>Une petite fenêtre à garder à côté du jeu, avec ta session en cours.</p></div><div class="mini" aria-hidden="true"><header><span>Session</span><span>51 min</span></header><div class="sc">7<i>–</i>4</div><div class="ft"><span>64 % de victoires</span><span>11 parties</span></div></div></article>
+<article class="tile rv d1"><h3>Plusieurs comptes</h3><p>Ton compte principal et ton smurf, chacun ses stats. Un clic pour passer de l'un à l'autre.</p><div class="pic left"><img src="img/vues/profil.webp" alt="Le profil de Nyxen, compte principal, avec ses parties et son pourcentage de victoires" width="792" height="237" loading="lazy"></div></article>
+<article class="tile text rv d2"><div><h3>À jour, tout seul</h3><p>Chaque nouvelle version s'installe au lancement suivant. Les dernières&nbsp;:</p></div><ul class="vlist" data-dernieres><li><b>9.9.0</b><span>21 décembre 2026</span></li><li><b>9.8.0</b><span>21 décembre 2026</span></li><li><b>9.7.1</b><span>17 décembre 2026</span></li></ul></article>
+</div>
+</section>
+
+<section class="wrap sec" id="live" aria-labelledby="t-live">
+<div class="sec-head rv">
+<p class="kick">Live TikTok</p>
+<h2 id="t-live">Ton live, compté tout seul. <span>Toi contre les viewers.</span></h2>
+<p class="lede">Un overlay de score et un bandeau pour le numéro de ta room. Tu les ajoutes une fois dans TikTok LIVE Studio, ensuite ils se mettent à jour à chaque partie.</p>
+</div>
+<div class="live rv">
+<span class="onair" aria-hidden="true">EN DIRECT</span>
+<div class="ov-wrap">
+<div class="ov" id="ov" data-tilt data-rx="0" data-ry="0" role="img" aria-label="Exemple d'overlay : Nyxen, 7 victoires et 4 défaites en 1v1 contre les viewers">
+<div class="ov-side l" aria-hidden="true"><div class="ov-pic"><img src="img/marque.png" alt="" width="650" height="272"></div><div class="ov-id"><small>Perso</small><b>NYXEN</b></div></div>
+<div class="ov-mid" aria-hidden="true"><b><span class="roll"><span>6</span><span>7</span></span></b><i>1V1</i><b>4</b><small class="l">VICTOIRES</small><small class="r">DÉFAITES</small><span class="sweep"></span></div>
+<div class="ov-side r" aria-hidden="true"><div class="ov-id"><small>Dernier adversaire</small><b>VIEWERS</b></div><div class="ov-pic q">?</div></div>
+</div>
+</div>
+<div class="live-cap">
+<div><b>Compté tout seul</b><span>Une victoire, un point, quelques secondes après la fin de la partie.</span></div>
+<div><b>Perso, classé ou casual</b><span>Un score par mode. « Auto » suit ta dernière partie.</span></div>
+<div><b>Ta room en grand</b><span>Le numéro et le serveur, pour que tes viewers te rejoignent.</span></div>
+</div>
+</div>
+</section>
+
+<section class="wrap sec" aria-labelledby="t-confiance">
+<div class="sec-head rv">
+<p class="kick">Confiance</p>
+<h2 id="t-confiance">Rien à cacher. <span>Tout à vérifier.</span></h2>
+</div>
+<div class="trust">
+<div class="rv"><h3><em>01</em>Il ne touche jamais au jeu</h3><p>Il ne lit pas sa mémoire, n'y injecte rien, ne modifie aucun de ses fichiers et n'automatise aucune action. Il lit tes replays une fois la partie finie, et l'API publique de Brawlhalla.</p></div>
+<div class="rv d1"><h3><em>02</em>Des mises à jour signées</h3><p>Chaque version est signée. RAVN vérifie la signature avant d'installer quoi que ce soit, et refuse tout fichier qui ne la porte pas.</p></div>
+<div class="rv"><h3><em>03</em>Rien n'est envoyé à l'auteur</h3><p>Pas de compte, pas de pub, aucune mesure d'audience, ni dans l'app ni sur ce site. Tes parties et tes stats restent sur ton PC.</p></div>
+<div class="rv d1"><h3><em>04</em>Sans droits d'administrateur</h3><p>Il s'installe dans ton dossier Windows, et se désinstalle comme n'importe quelle app, en te demandant si tu gardes tes données.</p></div>
+</div>
+<div class="hash rv" data-si-version hidden><span>Empreinte SHA-256 de RAVN <span data-version></span></span><code id="sha" data-sha></code><button class="btn" type="button" data-copy="#sha">Copier</button></div>
+</section>
+
+<section class="wrap sec" id="installer" aria-labelledby="t-installer">
+<div class="sec-head rv">
+<p class="kick">Installation</p>
+<h2 id="t-installer">Trois minutes. <span>Ensuite, tu joues.</span></h2>
+</div>
+<div class="steps">
+<div class="step rv"><h3>Télécharge</h3><p>Un seul fichier, RAVN.exe. Ouvre-le : il propose de s'installer dans le menu Démarrer et sur le Bureau.</p></div>
+<div class="step rv d1"><h3>Laisse-le chercher</h3><p>Il trouve ton dossier de replays et te propose ton compte d'après les pseudos qui reviennent le plus.</p></div>
+<div class="step rv d2"><h3>Joue</h3><p>Chaque partie apparaît toute seule. Les nouvelles versions aussi.</p></div>
+</div>
+<p class="tip rv"><b>Windows te prévient ?</b> C'est normal pour une app encore peu connue : clique sur « Informations complémentaires », puis sur « Exécuter quand même ». <a href="aide.html#smartscreen">Pourquoi, et comment vérifier le fichier</a>.</p>
+</section>
+
+<section class="wrap sec" id="questions" aria-labelledby="t-questions">
+<div class="qa">
+<div class="sec-head">
+<p class="kick">Questions</p>
+<h2 id="t-questions">Ce qu'on demande souvent.</h2>
+<p>Une autre question, un bug, une idée ? Écris à <a href="mailto:ope1765@protonmail.com">ope1765@protonmail.com</a>.</p>
+</div>
+<div class="faq">
+<details><summary>Est-ce que je risque un ban ?</summary><div class="ans"><p>RAVN ne touche pas au jeu. Il ne lit pas sa mémoire, n'y injecte rien, ne modifie aucun de ses fichiers, n'automatise aucune action et n'agit jamais pendant une partie. Il lit tes replays une fois la partie finie, et l'API publique officielle de Brawlhalla, comme un site de stats.</p><p>Mais RAVN n'est pas autorisé par Ubisoft, et les conditions d'utilisation d'Ubisoft interdisent les logiciels tiers non autorisés. Personne ne peut donc te promettre zéro risque : tu l'utilises sous ta responsabilité. Le détail est dans les <a href="conditions.html#brawlhalla">conditions d'utilisation</a>.</p></div></details>
+<details><summary>Windows affiche « Windows a protégé votre ordinateur »</summary><div class="ans"><p>C'est l'avertissement SmartScreen pour les programmes encore peu connus. Clique sur « Informations complémentaires », puis sur « Exécuter quand même ». Tout est expliqué dans l'<a href="aide.html#smartscreen">aide</a>, avec la façon de vérifier que le fichier est bien le bon.</p></div></details>
+<details><summary>Mes données partent où ?</summary><div class="ans"><p>Nulle part. Tes parties et tes stats restent sur ton PC. RAVN n'a pas de compte, pas de pub, et n'envoie rien à son auteur. Le détail des connexions est dans la page <a href="confidentialite.html">confidentialité</a>.</p></div></details>
+<details><summary>C'est vraiment gratuit ?</summary><div class="ans"><p>Oui. Sans pub, sans abonnement, sans compte à créer, sans version payante.</p></div></details>
+<details><summary>Comment il se met à jour ?</summary><div class="ans"><p>Tout seul. RAVN regarde de temps en temps s'il y a une nouvelle version, la télécharge, vérifie sa signature et l'installe au lancement suivant. Tu peux couper ça dans les réglages.</p></div></details>
+<details><summary>Ça marche sur Mac, sur console ou sur téléphone ?</summary><div class="ans"><p>Non, seulement sur Windows 10 et 11 : RAVN a besoin des replays que le jeu enregistre sur PC.</p></div></details>
+<details><summary>L'app est en français ?</summary><div class="ans"><p>Oui. Elle suit la langue de Windows, et tu la changes dans <b>Comptes et réglages</b>. Il existe aussi une version anglaise et quelques autres, encore incomplètes.</p></div></details>
+<details><summary>RAVN est officiel ?</summary><div class="ans"><p>Non. C'est un projet de fan, fait par Ope, sans lien avec Blue Mammoth Games ni Ubisoft.</p></div></details>
+<details><summary>Comment le désinstaller ?</summary><div class="ans"><p>Comme n'importe quelle app : Paramètres de Windows, Applications, RAVN, Désinstaller. Il te demande si tu veux garder tes données.</p></div></details>
+</div>
+</div>
+</section>
+
+<section class="last" aria-labelledby="t-fin">
+<img class="mark rv" src="img/marque.png" alt="" width="650" height="272" loading="lazy">
+<h2 class="rv d1" id="t-fin">Ta prochaine partie <span class="metal">compte déjà.</span></h2>
+<div class="cta rv d2"><a class="btn main big" href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Télécharger pour Windows</a><a class="btn big" href="demo.html">Essayer la démo <span class="arr" aria-hidden="true">→</span></a></div>
+<p class="meta rv d3"><span>Gratuit</span><span>Windows 10 et 11</span><span>Sans compte</span></p>
+</section>
+
+</main>
+<footer>
+<div class="wrap foot">
+<div class="about"><img src="img/ravn.png" alt="RAVN" width="1845" height="272" loading="lazy"><p>Tracker Brawlhalla gratuit pour Windows, par Ope.</p></div>
+<nav aria-label="RAVN"><b>RAVN</b><a href="https://github.com/ope0000/ope0000.github.io/releases/latest/download/RAVN.exe" data-dl>Télécharger</a><a href="demo.html">Démo</a><a href="nouveautes.html">Nouveautés</a><a href="aide.html">Aide</a><a href="mailto:ope1765@protonmail.com">Contact</a></nav>
+<nav aria-label="Informations légales"><b>Légal</b><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a><a href="licences.txt">Licences des logiciels libres</a></nav>
+<p class="legal">RAVN est un projet de fan, non officiel. Il n'est ni approuvé ni soutenu par Blue Mammoth Games ou Ubisoft, et n'a aucun lien avec eux. Brawlhalla est une marque de Blue Mammoth Games. Les autres marques citées appartiennent à leurs propriétaires. © 2026 Ope.</p>
+</div>
+<img class="giant" src="img/ravn.png" alt="" width="1845" height="272" loading="lazy">
+</footer>
+<script src="site.js" defer></script>
+<script src="r-forme.js" defer></script>
+<script src="r3d.js" defer></script>
+</body>
+</html>

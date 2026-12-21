@@ -1,0 +1,261 @@
+[
+  {
+    "date": "2026-12-21",
+    "notes": [
+      "RAVN parle maintenant 9 langues : français, anglais, espagnol, portugais (Brésil), allemand, italien, arabe, chinois et japonais. Elle suit la langue de Windows, et se change dans Comptes et réglages.",
+      "Quelques écrans restent en français pour l'instant (rétrospective, salle de replay, coffre, sauvegarde et une partie des réglages). En arabe, les textes sont bien écrits de droite à gauche, mais la mise en page reste de gauche à droite.",
+      "La recherche de parties par date accepte plus de formats, comme 12.12.26 ou 2026-12-12.",
+      "Petites corrections de texte : pluriels et rangs (1re, 2e…)."
+    ],
+    "version": "9.9.0"
+  },
+  {
+    "date": "2026-12-21",
+    "notes": [
+      "Première version sur le site.",
+      "RAVN s'installe tout seul au premier lancement : menu Démarrer, Bureau et Applications installées de Windows.",
+      "Les prochaines versions arrivent toutes seules, vérifiées avant d'être posées.",
+      "Nouvelle partie « Version et mises à jour » dans Comptes et réglages.",
+      "Tes données restent là où elles étaient : rien à refaire."
+    ],
+    "version": "9.8.0"
+  },
+  {
+    "date": "2026-12-17",
+    "notes": [
+      "Un joueur qui change de pseudo garde toutes ses anciennes parties sur sa fiche.",
+      "Le bloc « Ses équipes 2v2 » ne reste plus vide pour quelqu'un qui ne joue qu'en 2v2.",
+      "L'accueil reste propre en petite fenêtre : la date de la prochaine saison se cache s'il n'y a pas la place, et le rang n'est plus coupé.",
+      "Accords corrigés : plus de « 1 parties » ni de « 1e »."
+    ],
+    "version": "9.7.1"
+  },
+  {
+    "date": "2026-12-17",
+    "notes": [
+      "Live en ranked : pendant les placements, plus d'ancien elo ni d'ancien rang. L'overlay affiche « placement 4/10 », puis le vrai elo dès que Brawlhalla le donne.",
+      "Le dernier adversaire s'affiche à droite, avec sa légende et son rang à lui.",
+      "En 2v2 et en 3v3, tes coéquipiers apparaissent dans l'overlay, chacun avec son nom et une image ou un GIF.",
+      "Dans Adversaires et Joueurs, un elo de la saison précédente est marqué comme tel.",
+      "Les pages en ligne ne restent plus bloquées quand un joueur est en placement.",
+      "La page Analyse est retirée."
+    ],
+    "version": "9.7.0"
+  },
+  {
+    "date": "2026-12-16",
+    "notes": [
+      "Les images du live acceptent les GIF, WEBP et PNG animés, qui tournent en boucle dans l'overlay.",
+      "Un gros GIF se prépare en quelques secondes sans bloquer la fenêtre.",
+      "L'animation se met en pause dans RAVN quand tu joues, mais continue dans l'overlay."
+    ],
+    "version": "9.6.0"
+  },
+  {
+    "date": "2026-12-16",
+    "notes": [
+      "Le score du live compte une partie en une demi-seconde, même quand les serveurs de Brawlhalla rament.",
+      "L'overlay ne reste plus bloqué à 0-0 si RAVN redémarre pendant que TikTok charge la page.",
+      "Début de saison : les elos et les classements de la saison précédente ne passent plus pour ceux du moment.",
+      "Relancer RAVN ramène la fenêtre déjà ouverte au lieu d'en ouvrir une deuxième.",
+      "L'export s'ouvre correctement dans Excel, et la recherche de parties marche sans les accents.",
+      "25 corrections au total."
+    ],
+    "version": "9.5.1"
+  },
+  {
+    "date": "2026-12-16",
+    "notes": [
+      "Live : tu choisis ce que montre l'overlay, Perso, Ranked 1v1, 2v2, 3v3, Casual, ou Auto qui suit ta dernière partie.",
+      "Chaque mode garde son propre score.",
+      "En ranked, la session affiche victoires, défaites, elo, ce qu'elle t'a rapporté et la bannière de ton rang.",
+      "Une session ranked ou casual repart de zéro après 3 heures sans jouer ; le score contre les viewers ne bouge que si tu le remets à zéro."
+    ],
+    "version": "9.5.0"
+  },
+  {
+    "date": "2026-12-16",
+    "notes": [
+      "Le score du live ne compte plus que les parties personnalisées en 1v1 : classées, normales, bots, tournois et parties quittées sont ignorés.",
+      "Nouvelle section « Dernières parties » dans la page Live : ce qui a compté, ce qui n'a pas compté et pourquoi.",
+      "Une image au choix de chaque côté de l'overlay, à cadrer à la souris.",
+      "« Overlays toujours prêts » : les overlays répondent même quand RAVN est fermé."
+    ],
+    "version": "9.4.0"
+  },
+  {
+    "date": "2026-12-15",
+    "notes": [
+      "Six corrections dans le Live : score par viewer qui ne repartait pas de zéro, point perdu en changeant un réglage, overlay figé après un redémarrage, nom vide chez un nouveau compte, partie comptée en retard, case du code de room qui disparaissait.",
+      "Une image de légende introuvable affiche « ? » au lieu d'une icône cassée."
+    ],
+    "version": "9.3.1"
+  },
+  {
+    "date": "2026-12-15",
+    "notes": [
+      "Nouvelle page Live TikTok, avec deux overlays : le score 1v1 contre les viewers et la carte du code de la room.",
+      "Le score se compte tout seul, quelques secondes après chaque partie jouée en room.",
+      "Deux modes : un score pour tout le live, ou un score par viewer avec une limite (en 3, en 5…).",
+      "Nom, texte et couleurs modifiables, mis à jour en direct dans le live."
+    ],
+    "version": "9.3.0"
+  },
+  {
+    "date": "2026-12-14",
+    "notes": [
+      "Passage à la nouvelle saison : l'ancien rang passe dans « Fin de saison », et l'accueil compte tes placements.",
+      "La courbe d'elo est séparée par saison : plus de fausse chute après la remise à zéro.",
+      "« À jour il y a… » se lit sur n'importe quelle illustration.",
+      "La page Joueurs compte aussi les rencontres des anciens replays, et l'elo d'un joueur est le même partout."
+    ],
+    "version": "9.2.1"
+  },
+  {
+    "date": "2026-12-14",
+    "notes": [
+      "Ouverture plus rapide (−36 %) et mémoire réduite d'environ 40 %.",
+      "Le processeur travaille bien moins pendant les animations et le défilement.",
+      "Plus de petit blocage à chaque mise à jour des stats. Rien n'a été retiré ni baissé en qualité."
+    ],
+    "version": "9.2.0"
+  },
+  {
+    "date": "2026-12-14",
+    "notes": [
+      "Nouvelle page Joueurs : recherche par pseudo, ID Brawlhalla ou lien Steam, avec l'elo, le record et la place mondiale dans chaque mode.",
+      "Fiche de joueur avec son elo par légende et ses équipes 2v2.",
+      "Mise à jour automatique toutes les 5 minutes, une minute après chaque partie et en revenant sur la fenêtre, avec l'heure du dernier relevé.",
+      "Actualisation bien plus rapide : quelques secondes au lieu d'environ 40."
+    ],
+    "version": "9.1.0"
+  },
+  {
+    "date": "2026-12-14",
+    "notes": [
+      "Une page qui plante affiche un message au lieu de fermer l'app, et le détail est noté dans erreurs.txt.",
+      "Base abîmée : RAVN la répare avec tout ce qui se lit encore et garde l'ancienne à côté.",
+      "Un replay impossible à copier ne bloque plus les suivants, et une panne de Brawlhalla n'efface plus le classement affiché.",
+      "L'interface rétrécit avec la fenêtre, les cartes manquantes ont leur image, et les courbes sont corrigées."
+    ],
+    "version": "9.0.2"
+  },
+  {
+    "date": "2026-12-13",
+    "notes": [
+      "Correction d'un plantage à l'ouverture d'un second compte, à certaines tailles de fenêtre."
+    ],
+    "version": "9.0.1"
+  },
+  {
+    "date": "2026-12-13",
+    "notes": [
+      "Nouvelle salle de replay : les deux légendes face à face, le chrono du jeu, les stocks et les deux manettes, chaque touche en barre.",
+      "Lecture de ×0,1 à ×2, image par image, en boucle, ou seulement les secondes avant chaque stock.",
+      "« Comparer avec le jeu » : RAVN devient une bande au-dessus de Brawlhalla pour vérifier touche par touche.",
+      "La page Style est retirée ; les habitudes restent sur les fiches des adversaires.",
+      "Première version qui se partage : elle démarre vide et trouve les replays de chacun."
+    ],
+    "version": "9.0.0"
+  },
+  {
+    "date": "2026-12-13",
+    "notes": [
+      "Si un patch change le format des replays, RAVN les met quand même à l'abri, te prévient, et les relit dès qu'il sait les lire.",
+      "« Vérifier les fichiers » (Coffre) : RAVN recalcule la somme de contrôle écrite par le jeu dans chaque replay."
+    ],
+    "version": "8.0.1"
+  },
+  {
+    "date": "2026-12-13",
+    "notes": [
+      "Revoir une partie touche par touche, du quart de la vitesse au double.",
+      "Méta : ce que jouent les 100 meilleurs de ta région en 1v1.",
+      "En face : toutes les légendes croisées en duel, avec une fiche « L'affronter » pour chacune.",
+      "Compte à rebours de la saison suivante, et ce que devient chaque elo à la remise à zéro.",
+      "Classement 2v2 en solo. Les défis sont retirés : tout se remplit seul."
+    ],
+    "version": "8.0.0"
+  },
+  {
+    "date": "2026-12-13",
+    "notes": [
+      "Rétrospective : ta saison ou ton année racontée en plein écran, avec une image finale à enregistrer.",
+      "Équilibrage : RAVN lit les notes de patch officielles et garde ce qui touche tes légendes.",
+      "À essayer : des légendes que tu joues peu, choisies d'après tes heures sur chaque arme.",
+      "Rivaux, coéquipiers et séries dans Adversaires.",
+      "Une étoile et une note sur chaque partie."
+    ],
+    "version": "7.0.0"
+  },
+  {
+    "date": "2026-12-13",
+    "notes": [
+      "Personnages et décors en couleur ; la lumière du fond prend la teinte de la légende affichée.",
+      "Classement de toutes les régions en 1v1, 2v2 et 3v3, avec recherche par pseudo.",
+      "Fiche de n'importe quel joueur, même jamais croisé, et de son clan.",
+      "Le détail de chaque partie montre chaque attaque et chaque stock perdu."
+    ],
+    "version": "6.0.0"
+  },
+  {
+    "date": "2026-12-12",
+    "notes": [
+      "« Toutes tes saisons » dans Classé : ton parcours saison par saison, avec ton record.",
+      "Les anciennes saisons se notent à la main, les suivantes s'ajoutent toutes seules.",
+      "Date de début de la saison suivante, corrigée toute seule quand le jeu la remet à zéro."
+    ],
+    "version": "5.1.0"
+  },
+  {
+    "date": "2026-12-12",
+    "notes": [
+      "L'app s'appelle maintenant RAVN, « corbeau » en danois et en norvégien, avec son logo.",
+      "Vraies bannières de rang, lues dans le jeu installé ; Diamant sans division.",
+      "Interface noir et blanc en verre, fluide jusqu'à 240 images par seconde.",
+      "Accueil : ta légende la plus jouée en grand, tes trois rangs, puis ta dernière session."
+    ],
+    "version": "5.0.0"
+  },
+  {
+    "date": "2026-12-12",
+    "notes": [
+      "Sous le nom Kenaz.",
+      "Récap de session sur l'accueil : victoires, défaites, elo gagné ou perdu, et la courbe partie par partie.",
+      "Classé : échelle des rangs, courbe d'elo, bilan de la saison et elo par légende.",
+      "Comparer : deux comptes, deux légendes ou deux saisons face à face."
+    ],
+    "version": "4.1.0"
+  },
+  {
+    "date": "2026-12-12",
+    "notes": [
+      "L'app devient Kenaz, avec un logo et une animation de bienvenue.",
+      "Dernière session sur l'accueil, chaque partie cliquable.",
+      "Fiche par adversaire, avec tes notes.",
+      "Ce qu'il te manque pour Valhallan."
+    ],
+    "version": "4.0.0"
+  },
+  {
+    "date": "2026-12-12",
+    "notes": [
+      "Sous le nom SAGA, interface refaite de A à Z : menu à gauche, parties en bleu ou rouge, détail qui s'ouvre sous la partie.",
+      "Portraits des légendes et icônes d'armes, téléchargés depuis le site officiel et gardés sur ton PC.",
+      "L'interface s'adapte aux écrans 2K, et Ctrl + / Ctrl - règlent la taille.",
+      "Les légendes à égalité ne changent plus de place à chaque image."
+    ],
+    "version": "3.0.0"
+  },
+  {
+    "date": "2026-12-11",
+    "notes": [
+      "Première version, sous le nom BHTrack.",
+      "Tes replays sont copiés dans un coffre avant que Brawlhalla les efface à la mise à jour suivante.",
+      "Lecture du format actuel des replays, et reconnaissance de ton compte par son ID, même si tu changes de pseudo.",
+      "Stats officielles par légende et en classé, avec l'API publique de Brawlhalla.",
+      "Pages Parties, Légendes, Analyse, Adversaires, Classé, Coffre et Comptes."
+    ],
+    "version": "0.1.0"
+  }
+]
